@@ -6,3 +6,7 @@ __pycache__/
 # test.pyc
 # main.pyc
 # app.pyc
+
+data/
+generated_icons/
+FRAS admin login, pass, hint.png
